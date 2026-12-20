@@ -855,6 +855,10 @@ The [go-ozzo](https://github.com/go-ozzo) organization holds Go libraries by Qia
 Projects by other people that use the stack. They are their authors' work, not mine — listed because a real
 application is the best documentation a library can get.
 
+- **[goro](https://github.com/kivutar/goro)** — an open Ragnarok Online client recreated in Go on GoGPU: the
+  window and presentation path use wgpu (Vulkan, Wayland), the UI is built with `gogpu/ui`, and desktop builds
+  stay CGO-free. MIT.
+
 - **[ironwail-go](https://github.com/darkliquid/ironwail-go)** — a port of the Quake engine to pure Go
   (`CGO_ENABLED=0`) built on gogpu, with a [write-up of the port](https://github.com/darkliquid/ironwail-go/blob/main/article/ironwail_go.md).
   The write-up describes the stack as of April 2026; the project tracks recent releases.
