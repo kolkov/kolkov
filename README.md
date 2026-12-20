@@ -859,6 +859,12 @@ application is the best documentation a library can get.
   (`CGO_ENABLED=0`) built on gogpu, with a [write-up of the port](https://github.com/darkliquid/ironwail-go/blob/main/article/ironwail_go.md).
   The write-up describes the stack as of April 2026; the project tracks recent releases.
 
+- **[Lens](https://github.com/Pairti-Pty-Ltd/lens)** — a project-based Markdown editor for Git projects on macOS,
+  written in Go and drawn with GoGPU (ui, gg, wgpu, gogpu). [Pairti Pty Ltd](https://pairti.com.au) ships it under
+  the MIT licence as a signed, notarised Homebrew cask, with Typst PDF preview and export, Pandoc Word export, a
+  built-in terminal, Git history, and a local MCP connection for agents; browser hosting via WebAssembly is in
+  progress. Its [website](https://lens.pairti.com.au/) thanks the people behind GoGPU.
+
 ---
 
 ## 📊 Statistics
